@@ -1,0 +1,56 @@
+{
+  "_style": {
+    "studio": "photorealistic studio photograph of {subject}, centered with space around it, three-quarter view from slightly above, isolated on a plain seamless pure white background, soft diffused studio light from upper left, subtle natural contact shadow, sharp detail, 100mm lens at f/8, no plate, no text, no logos, no letters, no packaging",
+    "animal": "photorealistic studio portrait photograph of {subject}, friendly and happy, whole body in frame, centered with space around it, three-quarter view from slightly above, isolated on a plain seamless pure white background, soft diffused studio light from upper left, subtle natural contact shadow, sharp detail, 100mm lens at f/8, no collar, no text, no logos, no letters"
+  },
+  "items/taco": {
+    "style": "studio",
+    "subject": "one crunchy golden hard-shell taco standing upright on its fold, filled with seasoned ground beef, shredded green lettuce, diced red tomato and grated orange cheddar",
+    "seed": 101
+  },
+  "items/cat": {
+    "style": "animal",
+    "subject": "one fluffy orange tabby cat sitting upright, looking at the camera with bright eyes",
+    "seed": 102
+  },
+  "items/goat": {
+    "style": "animal",
+    "subject": "one young white goat with small horns standing on all four legs, looking at the camera",
+    "seed": 103
+  },
+  "items/cheese": {
+    "style": "studio",
+    "subject": "one thick triangular wedge of pale yellow Swiss cheese with big round holes",
+    "seed": 104
+  },
+  "items/pizza": {
+    "style": "studio",
+    "subject": "one triangular slice of pepperoni pizza with bubbling melted mozzarella and a golden puffy crust, the point facing the camera",
+    "seed": 105
+  },
+  "items/burger": {
+    "style": "studio",
+    "subject": "one tall homemade cheeseburger: toasted sesame seed bun, thick grilled beef patty, melted cheddar, green lettuce and a red tomato slice",
+    "seed": 106
+  },
+  "items/dog": {
+    "style": "animal",
+    "subject": "one golden retriever puppy sitting upright, looking at the camera with its tongue out",
+    "seed": 107
+  },
+  "items/cow": {
+    "style": "animal",
+    "subject": "one cute black and white spotted young cow standing on all four legs, looking at the camera, no ear tags",
+    "seed": 108
+  },
+  "items/bacon": {
+    "style": "studio",
+    "subject": "three crispy wavy strips of cooked bacon lying side by side, parallel and slightly overlapping, seen from slightly above",
+    "seed": 203
+  },
+  "items/bread": {
+    "style": "studio",
+    "subject": "one golden brown crusty loaf of bread with two thick slices cut from the end, leaning against it",
+    "seed": 110
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "meal-survivor",
+  "private": true,
+  "type": "module",
+  "description": "Two-player pass-and-play luck game: pick a meal or an animal, and hope it survives the knockouts. Static site, no build step.",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "serve": "python3 -m http.server 8767"
+  }
+}

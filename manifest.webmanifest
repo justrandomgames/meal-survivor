@@ -1,0 +1,16 @@
+{
+  "name": "Meal Survivor",
+  "short_name": "Meal Survivor",
+  "description": "A two-player luck game: pick one, and hope it survives the knockouts.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#14231a",
+  "theme_color": "#14231a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
