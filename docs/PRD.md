@@ -137,6 +137,7 @@ The game is portrait only, with one screen laid out top to bottom:
 
 | Zone | Contents |
 |------|----------|
+| Nav bar | Floats over every screen, same as Snack Picker: "‹ All games" (top left, back to www.justrandomgames.com, same tab; the game is saved) and "New game" (top right, once a match exists; asks "Start a new game?" mid-match, not once it's finished). Hidden during the countdown so the "Don't look!" screen stays all black. |
 | Top bar | Two player chips (icon, name, score), round dots (● ○ ○), and the turn banner in the active player's colour |
 | Green bar | Announces each knockout ("Taco, you're out!"). **(default)** Between knockouts it shows "Round 2 of 3" or "Bonus round!" |
 | Board | 10 tiles, or 5 in a bonus round |
@@ -235,6 +236,7 @@ Arthur and Robert made these decisions on 14 December 2026. Meal Survivor replac
 | 2026-12-15 | Countdown | The ring and number go on a black screen that says "Here come the knockouts… Don't look!", instead of over the board. Robert's call. The odds don't change: the knockouts are picked, without looking at the picks, and saved before the screen goes black. |
 | 2026-12-15 | Result message | When one pick is out, the result banner says "Taco, you're out!" (the knocked-out pick) above "Arthur wins the round!", instead of "Robert's taco is out!". Robert's call. It echoes the knockout line, and the pick's ring colour and the winner's name already show whose it was. |
 | 2026-12-15 | Rounds | A match is three rounds, all played, like the other games, replacing first to 5 points. A round is a main round plus any bonus rounds it takes to settle a tie, and its winner gets 1 point, main or bonus. Robert's call. Each round stays a coin flip, so it's fair; a match is about 5.7 plays instead of 9.2. Keeping 2 points for a bonus win was rejected: 9% of matches would end level and need a tiebreak. |
+| 2026-12-15 | Nav bar | "All games" and "New game" pills at the top, copied from Snack Picker (commit c646819) so the games match. Robert's call. |
 
 ## 13. Open questions for Arthur
 

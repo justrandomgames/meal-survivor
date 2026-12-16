@@ -52,8 +52,43 @@ button:disabled { cursor: default; opacity: 0.6; }
   height: 100%;
   display: flex;
   flex-direction: column;
-  padding: calc(var(--safe-top) + 12px) calc(var(--safe-right) + 16px) calc(var(--safe-bottom) + 12px) calc(var(--safe-left) + 16px);
+  padding: calc(var(--safe-top) + var(--nav-space)) calc(var(--safe-right) + 16px) calc(var(--safe-bottom) + 12px) calc(var(--safe-left) + 16px);
 }
+
+/* ---------- Top bar: back to all the games, and New game. It floats over every screen (same as Snack Picker). ---------- */
+:root { --nav-top: 8px; --nav-h: 34px; --nav-space: calc(var(--nav-top) + var(--nav-h) + 8px); }
+.topnav {
+  position: fixed;
+  top: calc(var(--safe-top) + var(--nav-top));
+  left: calc(var(--safe-left) + 12px);
+  right: calc(var(--safe-right) + 12px);
+  z-index: 20; /* under modals (30), so an open modal has to be answered first */
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+}
+.nav-btn {
+  pointer-events: auto;
+  position: relative;
+  height: var(--nav-h);
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.nav-btn span { font-size: 22px; line-height: 0; margin-top: -2px; }
+.nav-btn::after { content: ""; position: absolute; inset: -5px -2px; } /* 44pt touch target */
+.nav-btn:active { transform: scale(0.96); }
+.nav-btn[hidden] { display: none; }
+body:has(.countdown) .topnav { visibility: hidden; } /* the "Don't look!" screen stays all black */
 
 .p0 { --pc: var(--pink); --pc-deep: var(--pink-deep); }
 .p1 { --pc: var(--blue); --pc-deep: var(--blue-deep); }
@@ -461,7 +496,8 @@ button:disabled { cursor: default; opacity: 0.6; }
 
 /* Short screens: a tighter top bar and bottom, so the tiles keep their size. */
 @media (max-height: 600px) {
-  .screen { padding-top: calc(var(--safe-top) + 8px); padding-bottom: calc(var(--safe-bottom) + 8px); }
+  :root { --nav-top: 6px; }
+  .screen { padding-top: calc(var(--safe-top) + var(--nav-space)); padding-bottom: calc(var(--safe-bottom) + 8px); }
   .game { gap: 6px; }
   .hud { gap: 6px; }
   .chip .tile { --s: 30px; }

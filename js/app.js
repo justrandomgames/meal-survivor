@@ -10,6 +10,7 @@ import { load, save } from './storage.js';
 
 const app = document.getElementById('app');
 const toastEl = document.getElementById('toast');
+const newGameBtn = document.getElementById('new-game');
 
 // ---------- State ----------
 let setup = { players: [{ name: '', icon: 'cat' }, { name: '', icon: 'dog' }] };
@@ -51,6 +52,7 @@ function setScreen(html) {
   toastEl.classList.remove('show');
   app.innerHTML = html;
   app.scrollTop = 0;
+  if (newGameBtn) newGameBtn.hidden = !match; // New game only shows once there's a game to leave
 }
 
 // ---------- Art preloading ----------
@@ -102,6 +104,7 @@ function showSetup() {
       <div class="setup-footer"><button class="btn btn-green" data-action="start">Start</button></div>
     </div>`);
   app.querySelectorAll('.icon-choice[aria-pressed="true"]').forEach((b) => b.scrollIntoView({ block: 'nearest', inline: 'center' }));
+  app.querySelector('.screen').scrollTop = 0; // centring an icon can also scroll the page down a little; start at the top
 }
 
 function selectIcon(p, icon) {
@@ -488,6 +491,26 @@ function showMenu() {
     </div>`);
 }
 
+/** Top bar's New game: back to the players screen. A match still being played asks first. */
+function onNewGame() {
+  if (busy || modalOpen || !match) return;
+  if (match.stage === 'finished') return newGame();
+  openModal(`
+    <div class="modal">
+      <h2>Start a new game?</h2>
+      <p>This game will end.</p>
+      <button class="btn btn-primary" data-action="menu-close">Keep playing</button>
+      <button class="btn btn-plain" data-action="new-game">New game</button>
+    </div>`);
+}
+
+function newGame() {
+  stopEffects();
+  match = null;
+  persist();
+  showSetup();
+}
+
 document.addEventListener('visibilitychange', () => {
   if (document.hidden && match) persist();
 });
@@ -507,12 +530,14 @@ function onClick(e) {
     case 'again': startMatch(); break;
     case 'menu': showMenu(); break;
     case 'menu-close': closeModal(); break;
+    case 'new-game': newGame(); break;
     case 'menu-restart': startMatch(); break;
     default: break;
   }
 }
 
 app.addEventListener('click', onClick);
+newGameBtn?.addEventListener('click', onNewGame); // missing only if an old index.html is cached
 document.addEventListener('touchstart', () => {}, { passive: true }); // lets :active press styles work on iOS
 app.addEventListener('input', (e) => {
   if (e.target.matches('.name-input')) setup.players[Number(e.target.dataset.player)].name = e.target.value.trim();
