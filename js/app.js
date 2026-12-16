@@ -368,7 +368,7 @@ const RING_R = 52;
 const RING_C = 2 * Math.PI * RING_R;
 
 /**
- * The screen goes black: "Here come the knockouts… Don't look!", with a glowing red loading ring
+ * The screen goes black: "Here come the knockouts… Don't look!", with a glowing red-to-purple loading ring
  * and a red 1, 2, 3 in the middle, one second each. The knockouts were already picked, so this is
  * only suspense. Runs in real seconds even with reduced motion.
  */
@@ -381,6 +381,13 @@ async function countdown() {
     <p class="countdown-title">Here come the knockouts…</p>
     <div class="ring">
       <svg viewBox="0 0 120 120" aria-hidden="true">
+        <defs>
+          <linearGradient id="ring-glow" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ff3b3b"/>
+            <stop offset="0.55" stop-color="#ff2a55"/>
+            <stop offset="1" stop-color="#b04cff"/>
+          </linearGradient>
+        </defs>
         <circle class="ring-track" cx="60" cy="60" r="${RING_R}"/>
         <circle class="ring-fill" cx="60" cy="60" r="${RING_R}" stroke-dasharray="${RING_C}" stroke-dashoffset="${RING_C}"/>
       </svg>

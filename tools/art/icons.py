@@ -32,7 +32,7 @@ def icon(size: int, rounded: bool) -> Image.Image:
     bg.alpha_composite(glow.filter(ImageFilter.GaussianBlur(size * 0.09)))
     shadow = lambda im: Image.merge("RGBA", (*Image.new("RGB", im.size, (10, 40, 20)).split(), im.getchannel("A").point(lambda a: a * 0.45)))
     cat = piece("cat", int(size * 0.6))
-    taco = piece("taco", int(size * 0.3))
+    taco = piece("taco-crunchy", int(size * 0.3))
     if taco.width > size * 0.46:
         taco = taco.resize((int(size * 0.46), int(taco.height * size * 0.46 / taco.width)), Image.LANCZOS)
     base = int(size * 0.84)

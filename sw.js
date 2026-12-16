@@ -10,7 +10,7 @@
 // Art is fetched with `cache: 'no-cache'` too when it goes into the cache, so the browser's own
 // 10-minute copy of an older picture can't end up in a new cache.
 
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = `meal-survivor-${VERSION}`;
 const CORE = [
   './',

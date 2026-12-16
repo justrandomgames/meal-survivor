@@ -1,12 +1,14 @@
 {
   "_style": {
     "studio": "photorealistic studio photograph of {subject}, centered with space around it, three-quarter view from slightly above, isolated on a plain seamless pure white background, soft diffused studio light from upper left, subtle natural contact shadow, sharp detail, 100mm lens at f/8, no plate, no text, no logos, no letters, no packaging",
-    "animal": "photorealistic studio portrait photograph of {subject}, friendly and happy, whole body in frame, centered with space around it, three-quarter view from slightly above, isolated on a plain seamless pure white background, soft diffused studio light from upper left, subtle natural contact shadow, sharp detail, 100mm lens at f/8, no collar, no text, no logos, no letters"
+    "animal": "photorealistic studio portrait photograph of {subject}, friendly and happy, whole body in frame, centered with space around it, three-quarter view from slightly above, isolated on a plain seamless pure white background, soft diffused studio light from upper left, subtle natural contact shadow, sharp detail, 100mm lens at f/8, no collar, no text, no logos, no letters",
+    "side": "photorealistic studio photograph of {subject}, centered with space around it, side view at eye level, slightly turned, isolated on a plain seamless pure white background, soft diffused studio light from upper left, subtle natural contact shadow, sharp detail, 100mm lens at f/8, no plate, no text, no logos, no letters, no packaging"
   },
   "items/taco": {
-    "style": "studio",
-    "subject": "one crunchy golden hard-shell taco standing upright on its fold, filled with seasoned ground beef, shredded green lettuce, diced red tomato and grated orange cheddar",
-    "seed": 101
+    "style": "side",
+    "file": "items/taco-crunchy",
+    "seed": 401,
+    "subject": "one classic crunchy hard-shell taco standing upright, a thin brittle crisp fried yellow corn taco shell folded into a U shape like the letter U, the shell has small toasted bubbles and golden-brown spots, open at the top and filled with shredded green lettuce, diced red tomatoes and shredded white mozzarella cheese sticking out over the rim"
   },
   "items/cat": {
     "style": "animal",
@@ -25,8 +27,9 @@
   },
   "items/pizza": {
     "style": "studio",
-    "subject": "one triangular slice of pepperoni pizza with bubbling melted mozzarella and a golden puffy crust, the point facing the camera",
-    "seed": 105
+    "file": "items/pizza-stuffed-crust",
+    "seed": 402,
+    "subject": "one single triangular slice of pepperoni pizza lying flat, a clear triangle shape with a sharp pointed tip toward the camera and a wide back edge, the back edge is a thick puffy golden-brown stuffed crust brushed with glistening garlic butter, its cut ends showing melted mozzarella inside the crust, the slice covered edge to edge with round pepperoni slices on melted mozzarella and red tomato sauce"
   },
   "items/burger": {
     "style": "studio",

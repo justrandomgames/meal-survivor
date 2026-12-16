@@ -75,7 +75,7 @@ Every round, main or bonus, runs the same steps. Only the board size and the num
 3. The second picker taps a different item. Tapping the locked one shows "Pizza's taken. Pick another one." **(default wording)**
 4. **(default)** Once both picks are in, they're final. There is no undo.
 5. The computer picks the knockouts at random and saves them before the countdown starts, so reloading the page can't re-roll a round.
-6. Countdown: the screen goes black and says "Here come the knockouts… Don't look!", with a glowing red loading ring and a red 1, 2, 3 in the middle, lasting 3 seconds.
+6. Countdown: the screen goes black and says "Here come the knockouts… Don't look!", with a glowing loading ring that runs from red to purple and a glowing red 1, 2, 3 in the middle, lasting 3 seconds.
 7. The knockouts are revealed one at a time. For each one, the green bar at the top says "Taco, you're out!" and the taco disappears, leaving an empty spot. **(default)** There's about a 1-second pause between knockouts.
 8. A result banner shows the outcome (see Screens and messages), and scoring follows Ties and bonus rounds.
 
@@ -143,7 +143,7 @@ The game is portrait only, with one screen laid out top to bottom:
 | Board | 10 tiles, or 5 in a bonus round |
 | Bottom | The result banner, then Play Again and New players at the end of the match |
 
-**Countdown:** the whole screen goes black. "Here come the knockouts…" sits above a glowing red loading ring with a red number in the middle counting 1, 2, 3, one second each, and "Don't look!" sits below it in red. When it ends, the board comes back and the knockouts are revealed. No characters or mascots appear. (Poison Drink turned out to have no 1-2-3 ring, only a 1-to-5 count on a dark "close your eyes" screen, so this one is new.)
+**Countdown:** the whole screen goes black. "Here come the knockouts…" sits above a glowing loading ring, red shading to purple, with a glowing red number in the middle counting 1, 2, 3, one second each, and "Don't look!" sits below it in red. When it ends, the board comes back and the knockouts are revealed. No characters or mascots appear. (Poison Drink turned out to have no 1-2-3 ring, only a 1-to-5 count on a dark "close your eyes" screen, so this one is new.)
 
 **Knockout:** the green bar text changes, then **(default)** the tile fades and shrinks to an empty spot. Nothing eats it.
 
@@ -237,6 +237,8 @@ Arthur and Robert made these decisions on 14 December 2026. Meal Survivor replac
 | 2026-12-15 | Result message | When one pick is out, the result banner says "Taco, you're out!" (the knocked-out pick) above "Arthur wins the round!", instead of "Robert's taco is out!". Robert's call. It echoes the knockout line, and the pick's ring colour and the winner's name already show whose it was. |
 | 2026-12-15 | Rounds | A match is three rounds, all played, like the other games, replacing first to 5 points. A round is a main round plus any bonus rounds it takes to settle a tie, and its winner gets 1 point, main or bonus. Robert's call. Each round stays a coin flip, so it's fair; a match is about 5.7 plays instead of 9.2. Keeping 2 points for a bonus win was rejected: 9% of matches would end level and need a tiebreak. |
 | 2026-12-15 | Nav bar | "All games" and "New game" pills at the top, copied from Snack Picker (commit c646819) so the games match. Robert's call. |
+| 2026-12-16 | Countdown colours | The ring shades from red to purple, with a purple haze around the glow and the red number. A red moon behind the number was tried and dropped. Robert's call. Looks only; the odds don't change. |
+| 2026-12-16 | Taco and pizza art | The taco is a thin, crunchy hard shell, seen from the side, with lettuce, tomatoes and white mozzarella and no beef. The pizza is a triangular pepperoni slice with a thick stuffed crust brushed with garlic butter, in the style Robert asked for (Papa John's), kept unbranded: no box, logo or sauce cup. New file names (`taco-crunchy`, `pizza-stuffed-crust`) and cache v2, so phones drop the old pictures. Robert's call. |
 
 ## 13. Open questions for Arthur
 
