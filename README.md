@@ -1,5 +1,7 @@
 # Meal Survivor
 
+> **Moved.** This game is now played at [www.justrandomgames.com/mealsurvivor](https://www.justrandomgames.com/mealsurvivor/), and its code is in [justrandomgames.github.io](https://github.com/justrandomgames/justrandomgames.github.io). The site here only redirects there. The original two-player version is in this repo's history.
+
 A two-player, pass-and-play luck game for one phone. Ten things sit on a board: taco, cat, goat, cheese, pizza, burger, dog, cow, bacon and bread. Each player picks one, then the computer knocks out three at random. If exactly one pick is knocked out, the other player wins the round. A tie (both safe or both out) sends you to a bonus round, five of the ten with two knocked out, until someone wins the round. Three rounds make a match.
 
 Designed by Arthur, part of [Just Random Games](https://www.justrandomgames.com). Requirements are in [docs/PRD.md](docs/PRD.md).
